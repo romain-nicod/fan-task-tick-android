@@ -6,16 +6,21 @@ This repository (fan-task-tick-android) and everything in it — the signed
 installation files, their checksums, the texts and the information published
 in it — is the exclusive property of Romain Nicod / AI-GMENTED.
 
-No permission is granted to copy, redistribute, publish, adapt, sell,
-sublicense or reuse any part of it, in whole or in part, without prior
-written consent from Romain Nicod / AI-GMENTED (contact@ai-gmented.pm).
+Except as the next paragraph states, no permission is granted to copy,
+redistribute, publish, adapt, sell, sublicense or reuse any part of it, in
+whole or in part, without prior written consent from Romain Nicod /
+AI-GMENTED (contact@ai-gmented.pm).
 
-The signed installation files published in this repository's releases may be
-downloaded, checked and installed on your own devices, and run there: that is
-what they are published for. Nothing else is granted.
+Anyone may, free of charge, download the signed installation files (APK)
+published in this repository's releases after this licence took effect,
+check them against the published SHA256SUMS, and install and run unmodified
+copies of them on devices they own or control. This permission covers those
+files only. It does not allow giving copies to others, publishing them
+elsewhere, modifying them, or reverse engineering them beyond what applicable
+law allows. The files are provided as is, without warranty of any kind.
 
 Any right of use granted to a client is set out in a separate written
-agreement with Romain Nicod / AI-GMENTED. This file grants none.
+agreement with Romain Nicod / AI-GMENTED. This file grants no other right.
 
 THIRD-PARTY COMPONENTS
 
