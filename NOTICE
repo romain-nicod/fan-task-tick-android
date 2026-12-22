@@ -23,11 +23,10 @@ the app.
   asks for: "powered by ai-gmented.pm", with a link to https://ai-gmented.pm.
   Versions of the gem released under CC BY 4.0 stay under it as released.
 
-- Based on kickoff by Romain Nicod (https://github.com/romain-nicod/kickoff):
-  the method and templates this work started from are used under the
-  additional permission in kickoff's NOTICE, which lets every file
-  bin/kickoff writes into a project be used under the terms that project
-  chooses.
+- Based on kickoff by Romain Nicod: the method and templates this work
+  started from are used under the additional permission in kickoff's NOTICE,
+  which lets every file bin/kickoff writes into a project be used under the
+  terms that project chooses.
 
 WHAT THE LICENCE DOES NOT PROTECT
 ---------------------------------
