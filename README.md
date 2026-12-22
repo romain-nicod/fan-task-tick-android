@@ -84,7 +84,7 @@ own updates, each time with your confirmation) and **network state** (so that th
 
 ## Licence and credits
 
-See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+All rights reserved: see [LICENSE](LICENSE) and [NOTICE](NOTICE). The release files published before this change keep the licence they were published under (CC BY 4.0), as the NOTICE explains.
 
 ## Support
 
