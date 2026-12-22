@@ -84,7 +84,7 @@ own updates, each time with your confirmation) and **network state** (so that th
 
 ## Licence and credits
 
-See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+See [LICENSE](LICENSE) and [NOTICE](NOTICE). This repository is "All rights reserved", except for the permission to download, install and run the release files that LICENSE grants. Earlier versions keep the licence they were published under, as the NOTICE explains.
 
 ## Support
 
